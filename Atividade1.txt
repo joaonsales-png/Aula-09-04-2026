@@ -1,0 +1,7 @@
+Data: 09/04/26
+
+NOME: João Nicolas Lima Sales
+
+Escola SENAI Cel. Auton furtado
+
+Treinando comandos GIT no repositório local
